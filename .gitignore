@@ -1,0 +1,8 @@
+gcj*.csv
+data/
+pairs.csv
+__pycache__/
+.venv/
+*.safetensors
+*.bin
+*.pt
