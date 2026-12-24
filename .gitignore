@@ -6,3 +6,7 @@ __pycache__/
 *.safetensors
 *.bin
 *.pt
+data_codenet/
+data_dijkstra/
+pairs*.csv
+*.zip
